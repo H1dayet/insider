@@ -1,13 +1,13 @@
 {
   "meta": {
     "source": "Nasdaq Trader Symbol Directory",
-    "nasdaq_file_timestamp": "File Creation Time: 1202202618:01",
-    "other_listed_file_timestamp": "File Creation Time: 1202202618:01",
-    "retrieved_at": "2026-12-03T03:52:45.546937+00:00",
-    "directory_rows": 6713,
-    "eligible_common_shares": 4712,
-    "unclassified_sectors": 172,
-    "unresolved_issuer_ids": 4712
+    "nasdaq_file_timestamp": "File Creation Time: 1203202615:41",
+    "other_listed_file_timestamp": "File Creation Time: 1203202615:41",
+    "retrieved_at": "2026-12-03T21:41:49.511435+00:00",
+    "directory_rows": 6701,
+    "eligible_common_shares": 4706,
+    "unclassified_sectors": 173,
+    "unresolved_issuer_ids": 4706
   },
   "securities": [
     {
@@ -951,7 +951,7 @@
     {
       "ticker": "AGXI",
       "name": "Ace Green Holdings, Inc. - Common stock",
-      "sector": "Unclassified",
+      "sector": "Industrials",
       "permanent_id": "issuer-unresolved:AGXI",
       "exchange": "Nasdaq"
     },
@@ -4492,7 +4492,7 @@
     },
     {
       "ticker": "BN",
-      "name": "Brookfield Corporation Class A Limited Voting Shares",
+      "name": "Brookfield Corporation Ltd. Class A Limited Voting Shares",
       "sector": "Real Estate",
       "permanent_id": "issuer-unresolved:BN",
       "exchange": "NYSE"
@@ -4544,13 +4544,6 @@
       "name": "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares",
       "sector": "Finance",
       "permanent_id": "issuer-unresolved:BNS",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "BNT",
-      "name": "Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares",
-      "sector": "Finance",
-      "permanent_id": "issuer-unresolved:BNT",
       "exchange": "NYSE"
     },
     {
@@ -4769,13 +4762,6 @@
       "sector": "Consumer Staples",
       "permanent_id": "issuer-unresolved:BRCC",
       "exchange": "NYSE"
-    },
-    {
-      "ticker": "BREZ",
-      "name": "Breeze Acquisition Corp. II - Ordinary Shares",
-      "sector": "Finance",
-      "permanent_id": "issuer-unresolved:BREZ",
-      "exchange": "Nasdaq"
     },
     {
       "ticker": "BRID",
@@ -5501,7 +5487,7 @@
     {
       "ticker": "CAPS",
       "name": "Capstone Holding Corp. - Common Stock",
-      "sector": "Health Care",
+      "sector": "Consumer Discretionary",
       "permanent_id": "issuer-unresolved:CAPS",
       "exchange": "Nasdaq"
     },
@@ -6056,13 +6042,6 @@
       "name": "Celsius Holdings, Inc. - Common Stock",
       "sector": "Consumer Staples",
       "permanent_id": "issuer-unresolved:CELH",
-      "exchange": "Nasdaq"
-    },
-    {
-      "ticker": "CELU",
-      "name": "Celularity Inc. - Class A Common Stock",
-      "sector": "Health Care",
-      "permanent_id": "issuer-unresolved:CELU",
       "exchange": "Nasdaq"
     },
     {
@@ -9794,6 +9773,13 @@
       "name": "Elong Power Holding Limited - Class A Ordinary Shares",
       "sector": "Miscellaneous",
       "permanent_id": "issuer-unresolved:ELPW",
+      "exchange": "Nasdaq"
+    },
+    {
+      "ticker": "ELRY",
+      "name": "Elroy Air, Inc. - Common Stock",
+      "sector": "Unclassified",
+      "permanent_id": "issuer-unresolved:ELRY",
       "exchange": "Nasdaq"
     },
     {
@@ -15537,13 +15523,6 @@
       "exchange": "Nasdaq"
     },
     {
-      "ticker": "IPST",
-      "name": "IP Strategy Holdings, Inc. - Common Stock",
-      "sector": "Consumer Staples",
-      "permanent_id": "issuer-unresolved:IPST",
-      "exchange": "Nasdaq"
-    },
-    {
       "ticker": "IPVV",
       "name": "InterPrivate Investment Partners V, Inc. - Class A Ordinary Shares",
       "sector": "Finance",
@@ -15565,25 +15544,11 @@
       "exchange": "Nasdaq"
     },
     {
-      "ticker": "IPXG",
-      "name": "Inection Point Acquisition Corp. VII  - Class A Ordinary Shares",
-      "sector": "Finance",
-      "permanent_id": "issuer-unresolved:IPXG",
-      "exchange": "Nasdaq"
-    },
-    {
       "ticker": "IQI",
       "name": "Invesco Quality Municipal Income Trust Common Stock",
       "sector": "Finance",
       "permanent_id": "issuer-unresolved:IQI",
       "exchange": "NYSE"
-    },
-    {
-      "ticker": "IQST",
-      "name": "iQSTEL Inc. - Common Stock",
-      "sector": "Telecommunications",
-      "permanent_id": "issuer-unresolved:IQST",
-      "exchange": "Nasdaq"
     },
     {
       "ticker": "IQV",
@@ -17742,6 +17707,13 @@
       "exchange": "NYSE"
     },
     {
+      "ticker": "LOBO",
+      "name": "LOBO TECHNOLOGIES LTD. - Class A Ordinary Shares",
+      "sector": "Consumer Discretionary",
+      "permanent_id": "issuer-unresolved:LOBO",
+      "exchange": "Nasdaq"
+    },
+    {
       "ticker": "LOCL",
       "name": "Local Bounti Corporation Common Stock",
       "sector": "Consumer Staples",
@@ -18901,13 +18873,6 @@
       "name": "MeiraGTx Holdings plc - Ordinary Shares",
       "sector": "Health Care",
       "permanent_id": "issuer-unresolved:MGTX",
-      "exchange": "Nasdaq"
-    },
-    {
-      "ticker": "MGX",
-      "name": "Metagenomi Therapeutics, Inc. - Common Stock",
-      "sector": "Health Care",
-      "permanent_id": "issuer-unresolved:MGX",
       "exchange": "Nasdaq"
     },
     {
@@ -20409,6 +20374,13 @@
       "exchange": "Nasdaq"
     },
     {
+      "ticker": "NG",
+      "name": "NovaGold Corp Voting Common Stock",
+      "sector": "Basic Materials",
+      "permanent_id": "issuer-unresolved:NG",
+      "exchange": "NYSE"
+    },
+    {
       "ticker": "NGEN",
       "name": "NervGen Pharma Corp. - Common stock",
       "sector": "Health Care",
@@ -20715,13 +20687,6 @@
       "sector": "Consumer Staples",
       "permanent_id": "issuer-unresolved:NOMD",
       "exchange": "NYSE"
-    },
-    {
-      "ticker": "NORD",
-      "name": "Nordicus Partners Corporation - Common Stock",
-      "sector": "Consumer Discretionary",
-      "permanent_id": "issuer-unresolved:NORD",
-      "exchange": "Nasdaq"
     },
     {
       "ticker": "NOV",
@@ -21145,7 +21110,7 @@
     },
     {
       "ticker": "NVGS",
-      "name": "Navigator Holdings Ltd. Ordinary Shares (Marshall Islands)",
+      "name": "Navigator Gas plc Ordinary Shares",
       "sector": "Consumer Discretionary",
       "permanent_id": "issuer-unresolved:NVGS",
       "exchange": "NYSE"
@@ -22712,6 +22677,13 @@
       "exchange": "Nasdaq"
     },
     {
+      "ticker": "PBT",
+      "name": "PBT Land and Minerals, Inc. Class A Common Stock",
+      "sector": "Energy",
+      "permanent_id": "issuer-unresolved:PBT",
+      "exchange": "NYSE"
+    },
+    {
       "ticker": "PBYI",
       "name": "Puma Biotechnology Inc - Common Stock",
       "sector": "Health Care",
@@ -24056,13 +24028,6 @@
       "exchange": "Nasdaq"
     },
     {
-      "ticker": "PTN",
-      "name": "Palatin Technologies, Inc. - Common Stock",
-      "sector": "Health Care",
-      "permanent_id": "issuer-unresolved:PTN",
-      "exchange": "Nasdaq"
-    },
-    {
       "ticker": "PTON",
       "name": "Peloton Interactive, Inc. - Common Stock",
       "sector": "Consumer Discretionary",
@@ -25208,13 +25173,6 @@
       "name": "Rambus, Inc. - Common Stock",
       "sector": "Technology",
       "permanent_id": "issuer-unresolved:RMBS",
-      "exchange": "Nasdaq"
-    },
-    {
-      "ticker": "RMCF",
-      "name": "Rocky Mountain Chocolate Factory, Inc. - Common Stock",
-      "sector": "Consumer Staples",
-      "permanent_id": "issuer-unresolved:RMCF",
       "exchange": "Nasdaq"
     },
     {
@@ -26905,13 +26863,6 @@
       "exchange": "Nasdaq"
     },
     {
-      "ticker": "SLE",
-      "name": "Super League Enterprise, Inc. - Common Stock",
-      "sector": "Technology",
-      "permanent_id": "issuer-unresolved:SLE",
-      "exchange": "Nasdaq"
-    },
-    {
       "ticker": "SLF",
       "name": "Sun Life Financial Inc. Common Stock",
       "sector": "Finance",
@@ -28102,6 +28053,13 @@
       "exchange": "Nasdaq"
     },
     {
+      "ticker": "SUPA",
+      "name": "Superplanet, Inc. - Common Stock",
+      "sector": "Unclassified",
+      "permanent_id": "issuer-unresolved:SUPA",
+      "exchange": "Nasdaq"
+    },
+    {
       "ticker": "SUPN",
       "name": "Supernus, Inc. - Common Stock",
       "sector": "Health Care",
@@ -28666,13 +28624,6 @@
       "name": "Atlassian Corporation  - Class A Common Stock",
       "sector": "Technology",
       "permanent_id": "issuer-unresolved:TEAM",
-      "exchange": "Nasdaq"
-    },
-    {
-      "ticker": "TECH",
-      "name": "Bio-Techne Corp - Common Stock",
-      "sector": "Health Care",
-      "permanent_id": "issuer-unresolved:TECH",
       "exchange": "Nasdaq"
     },
     {
@@ -30592,6 +30543,13 @@
       "sector": "Finance",
       "permanent_id": "issuer-unresolved:VAC",
       "exchange": "NYSE"
+    },
+    {
+      "ticker": "VAI",
+      "name": "Valor Energy Incorporated - Common Stock",
+      "sector": "Consumer Discretionary",
+      "permanent_id": "issuer-unresolved:VAI",
+      "exchange": "Nasdaq"
     },
     {
       "ticker": "VALU",
