@@ -1,12 +1,12 @@
 {
   "meta": {
     "source": "Nasdaq Trader Symbol Directory",
-    "nasdaq_file_timestamp": "File Creation Time: 1204202621:32",
-    "other_listed_file_timestamp": "File Creation Time: 1204202621:32",
-    "retrieved_at": "2026-12-05T13:24:13.062233+00:00",
+    "nasdaq_file_timestamp": "File Creation Time: 1207202621:31",
+    "other_listed_file_timestamp": "File Creation Time: 1207202621:31",
+    "retrieved_at": "2026-12-08T07:49:01.570448+00:00",
     "directory_rows": 6685,
     "eligible_common_shares": 4704,
-    "unclassified_sectors": 172,
+    "unclassified_sectors": 171,
     "unresolved_issuer_ids": 4704
   },
   "securities": [
@@ -1108,13 +1108,6 @@
       "sector": "Industrials",
       "permanent_id": "issuer-unresolved:AIR",
       "exchange": "NYSE"
-    },
-    {
-      "ticker": "AIRE",
-      "name": "reAlpha Tech Corp. - Common Stock",
-      "sector": "Finance",
-      "permanent_id": "issuer-unresolved:AIRE",
-      "exchange": "Nasdaq"
     },
     {
       "ticker": "AIRG",
@@ -2718,6 +2711,13 @@
       "sector": "Telecommunications",
       "permanent_id": "issuer-unresolved:ATEN",
       "exchange": "NYSE"
+    },
+    {
+      "ticker": "ATER",
+      "name": "Aterian, Inc. - Common Stock",
+      "sector": "Consumer Discretionary",
+      "permanent_id": "issuer-unresolved:ATER",
+      "exchange": "Nasdaq"
     },
     {
       "ticker": "ATEX",
@@ -4946,13 +4946,6 @@
       "exchange": "Nasdaq"
     },
     {
-      "ticker": "BTBT",
-      "name": "Bit Digital, Inc. - Ordinary Share",
-      "sector": "Finance",
-      "permanent_id": "issuer-unresolved:BTBT",
-      "exchange": "Nasdaq"
-    },
-    {
       "ticker": "BTCS",
       "name": "BTCS Inc. - Common Stock",
       "sector": "Finance",
@@ -6098,6 +6091,13 @@
       "name": "Cemtrex Inc. - Common Stock",
       "sector": "Technology",
       "permanent_id": "issuer-unresolved:CETX",
+      "exchange": "Nasdaq"
+    },
+    {
+      "ticker": "CETY",
+      "name": "Clean Energy Technologies, Inc. - Common Stock",
+      "sector": "Utilities",
+      "permanent_id": "issuer-unresolved:CETY",
       "exchange": "Nasdaq"
     },
     {
@@ -9727,6 +9727,13 @@
       "exchange": "Nasdaq"
     },
     {
+      "ticker": "ELOG",
+      "name": "Eastern International Ltd. - Ordinary Shares",
+      "sector": "Industrials",
+      "permanent_id": "issuer-unresolved:ELOG",
+      "exchange": "Nasdaq"
+    },
+    {
       "ticker": "ELOX",
       "name": "Eloxx Pharmaceuticals, Inc. - Common Stock",
       "sector": "Health Care",
@@ -10954,7 +10961,7 @@
     {
       "ticker": "FDVS",
       "name": "Foodverse Holding Limited - Class A Ordinary Shares",
-      "sector": "Unclassified",
+      "sector": "Consumer Discretionary",
       "permanent_id": "issuer-unresolved:FDVS",
       "exchange": "Nasdaq"
     },
@@ -11041,13 +11048,6 @@
       "sector": "Industrials",
       "permanent_id": "issuer-unresolved:FF",
       "exchange": "NYSE"
-    },
-    {
-      "ticker": "FFAI",
-      "name": "Faraday Future Intelligent Electric Inc. - Class A Common Stock",
-      "sector": "Industrials",
-      "permanent_id": "issuer-unresolved:FFAI",
-      "exchange": "Nasdaq"
     },
     {
       "ticker": "FFBC",
@@ -11908,13 +11908,6 @@
       "name": "Forefront Tech Holdings Acquisition Corp - Class A Ordinary Shares",
       "sector": "Finance",
       "permanent_id": "issuer-unresolved:FTHA",
-      "exchange": "Nasdaq"
-    },
-    {
-      "ticker": "FTHM",
-      "name": "Fathom Holdings Inc. - Common Stock",
-      "sector": "Finance",
-      "permanent_id": "issuer-unresolved:FTHM",
       "exchange": "Nasdaq"
     },
     {
@@ -15824,13 +15817,6 @@
       "exchange": "Nasdaq"
     },
     {
-      "ticker": "JBDI",
-      "name": "JBDI Holdings Limited - Class A Ordinary Shares",
-      "sector": "Unclassified",
-      "permanent_id": "issuer-unresolved:JBDI",
-      "exchange": "Nasdaq"
-    },
-    {
       "ticker": "JBGS",
       "name": "JBG SMITH Properties Common Shares",
       "sector": "Real Estate",
@@ -16756,7 +16742,7 @@
     },
     {
       "ticker": "KRSA",
-      "name": "Korsana Biosciences, Inc. - Common Stock",
+      "name": "Korsana Biosciences, Inc. - Ordinary Shares",
       "sector": "Health Care",
       "permanent_id": "issuer-unresolved:KRSA",
       "exchange": "Nasdaq"
@@ -20437,6 +20423,13 @@
       "exchange": "Nasdaq"
     },
     {
+      "ticker": "NIXX",
+      "name": "Nixxy, Inc. - Common Stock",
+      "sector": "Technology",
+      "permanent_id": "issuer-unresolved:NIXX",
+      "exchange": "Nasdaq"
+    },
+    {
       "ticker": "NJR",
       "name": "NewJersey Resources Corporation Common Stock",
       "sector": "Utilities",
@@ -20901,7 +20894,7 @@
     {
       "ticker": "NTH",
       "name": "Nth Cycle Holdings, Inc. Common Stock",
-      "sector": "Unclassified",
+      "sector": "Industrials",
       "permanent_id": "issuer-unresolved:NTH",
       "exchange": "NYSE"
     },
@@ -21788,17 +21781,17 @@
       "exchange": "NYSE"
     },
     {
-      "ticker": "OMH",
-      "name": "Ohmyhome Limited - Class A Ordinary Shares",
-      "sector": "Finance",
-      "permanent_id": "issuer-unresolved:OMH",
-      "exchange": "Nasdaq"
-    },
-    {
       "ticker": "OMSE",
       "name": "OMS Energy Technologies Inc. - Ordinary Shares",
       "sector": "Consumer Discretionary",
       "permanent_id": "issuer-unresolved:OMSE",
+      "exchange": "Nasdaq"
+    },
+    {
+      "ticker": "OMSW",
+      "name": "Ohmyswift Limited - Class A Ordinary Shares",
+      "sector": "Unclassified",
+      "permanent_id": "issuer-unresolved:OMSW",
       "exchange": "Nasdaq"
     },
     {
@@ -27605,6 +27598,13 @@
       "exchange": "Nasdaq"
     },
     {
+      "ticker": "SRTM",
+      "name": "Stratum Holdings Corp. - Common Stock",
+      "sector": "Finance",
+      "permanent_id": "issuer-unresolved:SRTM",
+      "exchange": "Nasdaq"
+    },
+    {
       "ticker": "SRTS",
       "name": "Sensus Healthcare, Inc. - Common Stock",
       "sector": "Health Care",
@@ -28753,13 +28753,6 @@
       "exchange": "NYSE"
     },
     {
-      "ticker": "TGL",
-      "name": "Treasure Global Inc. - Common Stock",
-      "sector": "Consumer Discretionary",
-      "permanent_id": "issuer-unresolved:TGL",
-      "exchange": "Nasdaq"
-    },
-    {
       "ticker": "TGLS",
       "name": "Tecnoglass Holdings Inc. Common Stock",
       "sector": "Consumer Discretionary",
@@ -29084,7 +29077,7 @@
     {
       "ticker": "TMS",
       "name": "Teamshares Inc. - Common Stock",
-      "sector": "Unclassified",
+      "sector": "Finance",
       "permanent_id": "issuer-unresolved:TMS",
       "exchange": "Nasdaq"
     },
@@ -29562,6 +29555,13 @@
       "name": "Tower Semiconductor Ltd. - Ordinary Shares",
       "sector": "Technology",
       "permanent_id": "issuer-unresolved:TSEM",
+      "exchange": "Nasdaq"
+    },
+    {
+      "ticker": "TSGB",
+      "name": "Treasure Global Inc. - Common Stock",
+      "sector": "Unclassified",
+      "permanent_id": "issuer-unresolved:TSGB",
       "exchange": "Nasdaq"
     },
     {
@@ -30311,13 +30311,6 @@
       "name": "Upwork Inc. - Common Stock",
       "sector": "Technology",
       "permanent_id": "issuer-unresolved:UPWK",
-      "exchange": "Nasdaq"
-    },
-    {
-      "ticker": "UPXI",
-      "name": "Upexi, Inc. - Common Stock",
-      "sector": "Finance",
-      "permanent_id": "issuer-unresolved:UPXI",
       "exchange": "Nasdaq"
     },
     {
@@ -32929,6 +32922,13 @@
       "name": "Zymeworks Inc. - Common Stock",
       "sector": "Health Care",
       "permanent_id": "issuer-unresolved:ZYME",
+      "exchange": "Nasdaq"
+    },
+    {
+      "ticker": "ZYMX",
+      "name": "JBDI Holdings Limited - Class A Ordinary Shares",
+      "sector": "Unclassified",
+      "permanent_id": "issuer-unresolved:ZYMX",
       "exchange": "Nasdaq"
     },
     {
