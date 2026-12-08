@@ -1,13 +1,13 @@
 {
   "meta": {
     "source": "Nasdaq Trader Symbol Directory",
-    "nasdaq_file_timestamp": "File Creation Time: 1207202621:31",
-    "other_listed_file_timestamp": "File Creation Time: 1207202621:31",
-    "retrieved_at": "2026-12-08T07:49:01.570448+00:00",
-    "directory_rows": 6685,
-    "eligible_common_shares": 4704,
-    "unclassified_sectors": 171,
-    "unresolved_issuer_ids": 4704
+    "nasdaq_file_timestamp": "File Creation Time: 1208202610:01",
+    "other_listed_file_timestamp": "File Creation Time: 1208202610:01",
+    "retrieved_at": "2026-12-08T15:32:15.310553+00:00",
+    "directory_rows": 6686,
+    "eligible_common_shares": 4705,
+    "unclassified_sectors": 172,
+    "unresolved_issuer_ids": 4705
   },
   "securities": [
     {
@@ -5459,7 +5459,7 @@
     {
       "ticker": "CAPS",
       "name": "Capstone Holding Corp. - Common Stock",
-      "sector": "Health Care",
+      "sector": "Consumer Discretionary",
       "permanent_id": "issuer-unresolved:CAPS",
       "exchange": "Nasdaq"
     },
@@ -25069,6 +25069,13 @@
       "sector": "Real Estate",
       "permanent_id": "issuer-unresolved:RITM",
       "exchange": "NYSE"
+    },
+    {
+      "ticker": "RITR",
+      "name": "Reitar Logtech Holdings Limited - Class A Ordinary Shares",
+      "sector": "Unclassified",
+      "permanent_id": "issuer-unresolved:RITR",
+      "exchange": "Nasdaq"
     },
     {
       "ticker": "RIVN",
