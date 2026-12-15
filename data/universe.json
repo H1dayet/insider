@@ -1,13 +1,13 @@
 {
   "meta": {
     "source": "Nasdaq Trader Symbol Directory",
-    "nasdaq_file_timestamp": "File Creation Time: 1211202618:01",
-    "other_listed_file_timestamp": "File Creation Time: 1211202618:01",
-    "retrieved_at": "2026-12-12T19:42:25.387280+00:00",
-    "directory_rows": 6671,
-    "eligible_common_shares": 4695,
-    "unclassified_sectors": 168,
-    "unresolved_issuer_ids": 4695
+    "nasdaq_file_timestamp": "File Creation Time: 1215202611:01",
+    "other_listed_file_timestamp": "File Creation Time: 1215202611:01",
+    "retrieved_at": "2026-12-15T16:08:59.442138+00:00",
+    "directory_rows": 6664,
+    "eligible_common_shares": 4694,
+    "unclassified_sectors": 169,
+    "unresolved_issuer_ids": 4694
   },
   "securities": [
     {
@@ -106,6 +106,13 @@
       "name": "Aardvark Therapeutics, Inc. - Common Stock",
       "sector": "Health Care",
       "permanent_id": "issuer-unresolved:AARD",
+      "exchange": "Nasdaq"
+    },
+    {
+      "ticker": "AASE",
+      "name": "Agassi Sports Entertainment Corp. - Common stock",
+      "sector": "Consumer Discretionary",
+      "permanent_id": "issuer-unresolved:AASE",
       "exchange": "Nasdaq"
     },
     {
@@ -3840,6 +3847,13 @@
       "exchange": "NYSE"
     },
     {
+      "ticker": "BFRG",
+      "name": "Bullfrog AI Holdings, Inc. - Common Stock",
+      "sector": "Health Care",
+      "permanent_id": "issuer-unresolved:BFRG",
+      "exchange": "Nasdaq"
+    },
+    {
       "ticker": "BFS",
       "name": "Saul Centers, Inc. Common Stock",
       "sector": "Real Estate",
@@ -5261,13 +5275,6 @@
       "exchange": "Nasdaq"
     },
     {
-      "ticker": "BZFD",
-      "name": "BuzzFeed, Inc. - Class A Common Stock",
-      "sector": "Consumer Discretionary",
-      "permanent_id": "issuer-unresolved:BZFD",
-      "exchange": "Nasdaq"
-    },
-    {
       "ticker": "C",
       "name": "Citigroup, Inc. Common Stock",
       "sector": "Finance",
@@ -5452,7 +5459,7 @@
     {
       "ticker": "CAPS",
       "name": "Capstone Holding Corp. - Common Stock",
-      "sector": "Consumer Discretionary",
+      "sector": "Health Care",
       "permanent_id": "issuer-unresolved:CAPS",
       "exchange": "Nasdaq"
     },
@@ -6561,13 +6568,6 @@
       "sector": "Industrials",
       "permanent_id": "issuer-unresolved:CLH",
       "exchange": "NYSE"
-    },
-    {
-      "ticker": "CLIK",
-      "name": "Click Holdings Limited - Ordinary Share",
-      "sector": "Consumer Discretionary",
-      "permanent_id": "issuer-unresolved:CLIK",
-      "exchange": "Nasdaq"
     },
     {
       "ticker": "CLIR",
@@ -10756,6 +10756,13 @@
       "exchange": "Nasdaq"
     },
     {
+      "ticker": "FBLL",
+      "name": "Football Manager SPAC Inc. - Class A ordinary shares",
+      "sector": "Unclassified",
+      "permanent_id": "issuer-unresolved:FBLL",
+      "exchange": "Nasdaq"
+    },
+    {
       "ticker": "FBNC",
       "name": "First Bancorp - Common Stock",
       "sector": "Finance",
@@ -11958,13 +11965,6 @@
       "sector": "Industrials",
       "permanent_id": "issuer-unresolved:FUL",
       "exchange": "NYSE"
-    },
-    {
-      "ticker": "FULC",
-      "name": "Fulcrum Therapeutics, Inc. - Common Stock",
-      "sector": "Health Care",
-      "permanent_id": "issuer-unresolved:FULC",
-      "exchange": "Nasdaq"
     },
     {
       "ticker": "FULT",
@@ -13404,7 +13404,7 @@
     {
       "ticker": "GVAI",
       "name": "Goodvision AI Holding Limited - Class A Ordinary shares",
-      "sector": "Unclassified",
+      "sector": "Technology",
       "permanent_id": "issuer-unresolved:GVAI",
       "exchange": "Nasdaq"
     },
@@ -15124,6 +15124,13 @@
       "exchange": "Nasdaq"
     },
     {
+      "ticker": "INEO",
+      "name": "INNEOVA Holdings Limited - Class A Ordinary Shares",
+      "sector": "Consumer Discretionary",
+      "permanent_id": "issuer-unresolved:INEO",
+      "exchange": "Nasdaq"
+    },
+    {
       "ticker": "INFQ",
       "name": "Infleqtion, Inc. Common Stock",
       "sector": "Technology",
@@ -15747,13 +15754,6 @@
       "exchange": "Nasdaq"
     },
     {
-      "ticker": "JACS",
-      "name": "Jackson Acquisition Company II Class A Ordinary Shares",
-      "sector": "Unclassified",
-      "permanent_id": "issuer-unresolved:JACS",
-      "exchange": "NYSE"
-    },
-    {
       "ticker": "JAKK",
       "name": "JAKKS Pacific, Inc. - Common Stock",
       "sector": "Consumer Discretionary",
@@ -16045,6 +16045,13 @@
       "name": "James River Group Holdings, Inc. - Common Stock",
       "sector": "Finance",
       "permanent_id": "issuer-unresolved:JRVR",
+      "exchange": "Nasdaq"
+    },
+    {
+      "ticker": "JSPR",
+      "name": "Jasper Therapeutics, Inc. - Class A Common Stock",
+      "sector": "Health Care",
+      "permanent_id": "issuer-unresolved:JSPR",
       "exchange": "Nasdaq"
     },
     {
@@ -21529,13 +21536,6 @@
       "exchange": "NYSE"
     },
     {
-      "ticker": "OGN",
-      "name": "Organon & Co. Common Stock",
-      "sector": "Health Care",
-      "permanent_id": "issuer-unresolved:OGN",
-      "exchange": "NYSE"
-    },
-    {
       "ticker": "OGS",
       "name": "ONE Gas, Inc. Common Stock",
       "sector": "Utilities",
@@ -21667,13 +21667,6 @@
       "sector": "Industrials",
       "permanent_id": "issuer-unresolved:OLN",
       "exchange": "NYSE"
-    },
-    {
-      "ticker": "OLOX",
-      "name": "Olenox Industries Inc. - Common Stock",
-      "sector": "Consumer Discretionary",
-      "permanent_id": "issuer-unresolved:OLOX",
-      "exchange": "Nasdaq"
     },
     {
       "ticker": "OLP",
@@ -22255,13 +22248,6 @@
       "sector": "Industrials",
       "permanent_id": "issuer-unresolved:OWLT",
       "exchange": "NYSE"
-    },
-    {
-      "ticker": "OXBR",
-      "name": "Oxbridge Re Holdings Limited - Ordinary Shares",
-      "sector": "Finance",
-      "permanent_id": "issuer-unresolved:OXBR",
-      "exchange": "Nasdaq"
     },
     {
       "ticker": "OXM",
@@ -23468,13 +23454,6 @@
       "exchange": "Nasdaq"
     },
     {
-      "ticker": "POLA",
-      "name": "Polar Power, Inc. - Common Stock",
-      "sector": "Miscellaneous",
-      "permanent_id": "issuer-unresolved:POLA",
-      "exchange": "Nasdaq"
-    },
-    {
       "ticker": "POLE",
       "name": "Andretti Acquisition Corp. II - Class A Ordinary Shares",
       "sector": "Unclassified",
@@ -23515,6 +23494,13 @@
       "sector": "Consumer Staples",
       "permanent_id": "issuer-unresolved:POST",
       "exchange": "NYSE"
+    },
+    {
+      "ticker": "POWB",
+      "name": "PowerBank Corporation - Common Stock",
+      "sector": "Utilities",
+      "permanent_id": "issuer-unresolved:POWB",
+      "exchange": "Nasdaq"
     },
     {
       "ticker": "POWI",
@@ -26856,6 +26842,13 @@
       "exchange": "Nasdaq"
     },
     {
+      "ticker": "SLTE",
+      "name": "Slate Medicines, Inc. - Common Stock",
+      "sector": "Unclassified",
+      "permanent_id": "issuer-unresolved:SLTE",
+      "exchange": "Nasdaq"
+    },
+    {
       "ticker": "SLVM",
       "name": "Sylvamo Corporation Common Stock",
       "sector": "Basic Materials",
@@ -27707,13 +27700,6 @@
       "name": "STERIS plc (Ireland) Ordinary Shares",
       "sector": "Health Care",
       "permanent_id": "issuer-unresolved:STE",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "STEM",
-      "name": "Stem, Inc. Class A Common Stock",
-      "sector": "Technology",
-      "permanent_id": "issuer-unresolved:STEM",
       "exchange": "NYSE"
     },
     {
@@ -29317,6 +29303,13 @@
       "name": "TripAdvisor, Inc. - Common Stock",
       "sector": "Technology",
       "permanent_id": "issuer-unresolved:TRIP",
+      "exchange": "Nasdaq"
+    },
+    {
+      "ticker": "TRLN",
+      "name": "Treeline Biosciences, Inc.  - Common Stock",
+      "sector": "Unclassified",
+      "permanent_id": "issuer-unresolved:TRLN",
       "exchange": "Nasdaq"
     },
     {
