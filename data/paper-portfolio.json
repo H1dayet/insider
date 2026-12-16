@@ -8,10 +8,10 @@
     "cash": 0.0,
     "shares": 12.90648891114065
   },
-  "last_processed_session": "2026-12-14",
+  "last_processed_session": "2026-12-15",
   "pending": {
-    "signal_session": "2026-12-14",
-    "generated_at": "2026-12-15T16:14:11.872878+00:00",
+    "signal_session": "2026-12-15",
+    "generated_at": "2026-12-16T00:31:28.121387+00:00",
     "execute_on": "2026-12-16",
     "market_active": false,
     "selected": []
@@ -22245,6 +22245,470 @@
       ],
       "executed_signal": true,
       "warnings": []
+    },
+    {
+      "date": "2026-12-15",
+      "signal_session": "2026-12-14",
+      "portfolio_value": 6026.10839015,
+      "benchmark_value": 8887.02116407,
+      "profit": -3973.89160985,
+      "daily_profit": -0.0,
+      "daily_return": -0.0,
+      "transaction_cost": 0.0,
+      "cash": 6026.10839015,
+      "holdings": [],
+      "stock_records": [
+        {
+          "ticker": "MRNA",
+          "profit": 368.1195529,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-09-22",
+          "complete": true
+        },
+        {
+          "ticker": "DELL",
+          "profit": -139.02775385,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-09-22",
+          "complete": true
+        },
+        {
+          "ticker": "TXG",
+          "profit": -72.33507456,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-09-24",
+          "complete": true
+        },
+        {
+          "ticker": "MXL",
+          "profit": -128.78421705,
+          "growth": 0.52434867,
+          "benchmark_growth": 0.90118706,
+          "entry_session": "2026-09-24",
+          "complete": true
+        },
+        {
+          "ticker": "TWST",
+          "profit": 164.9351547,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-09-24",
+          "complete": true
+        },
+        {
+          "ticker": "XHLD",
+          "profit": -943.07992488,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-09-24",
+          "complete": true
+        },
+        {
+          "ticker": "AEHR",
+          "profit": 127.68398218,
+          "growth": 0.45738396,
+          "benchmark_growth": 0.90118706,
+          "entry_session": "2026-09-24",
+          "complete": true
+        },
+        {
+          "ticker": "ATEX",
+          "profit": 34.78838662,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-09-24",
+          "complete": true
+        },
+        {
+          "ticker": "TH",
+          "profit": -8.76823656,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-09-24",
+          "complete": true
+        },
+        {
+          "ticker": "APPS",
+          "profit": -103.43711821,
+          "growth": 0.66637248,
+          "benchmark_growth": 0.90118706,
+          "entry_session": "2026-09-24",
+          "complete": true
+        },
+        {
+          "ticker": "MU",
+          "profit": -20.62553473,
+          "growth": 0.67837347,
+          "benchmark_growth": 0.89566584,
+          "entry_session": "2026-09-25",
+          "complete": true
+        },
+        {
+          "ticker": "BE",
+          "profit": -19.62022472,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-09-28",
+          "complete": true
+        },
+        {
+          "ticker": "VSXY",
+          "profit": -38.45873122,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-09-29",
+          "complete": true
+        },
+        {
+          "ticker": "IOVA",
+          "profit": -311.99093019,
+          "growth": 0.41365188,
+          "benchmark_growth": 0.89838867,
+          "entry_session": "2026-09-30",
+          "complete": true
+        },
+        {
+          "ticker": "FCEL",
+          "profit": 60.04699459,
+          "growth": 0.4569175,
+          "benchmark_growth": 0.90084518,
+          "entry_session": "2026-10-01",
+          "complete": true
+        },
+        {
+          "ticker": "ECO",
+          "profit": 62.10168896,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-10-02",
+          "complete": true
+        },
+        {
+          "ticker": "BAND",
+          "profit": -95.17780546,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-10-05",
+          "complete": true
+        },
+        {
+          "ticker": "XRPN",
+          "profit": -878.48370891,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-10-05",
+          "complete": true
+        },
+        {
+          "ticker": "COHU",
+          "profit": -109.82610429,
+          "growth": 0.51095676,
+          "benchmark_growth": 0.88488079,
+          "entry_session": "2026-10-06",
+          "complete": true
+        },
+        {
+          "ticker": "XMTR",
+          "profit": -21.71800329,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-10-06",
+          "complete": true
+        },
+        {
+          "ticker": "LIND",
+          "profit": -122.43138251,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-10-07",
+          "complete": true
+        },
+        {
+          "ticker": "PBF",
+          "profit": -168.31398528,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-10-09",
+          "complete": true
+        },
+        {
+          "ticker": "WFF",
+          "profit": -842.07029338,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-10-12",
+          "complete": true
+        },
+        {
+          "ticker": "DINO",
+          "profit": -21.59778616,
+          "growth": 0.65372406,
+          "benchmark_growth": 0.88416495,
+          "entry_session": "2026-10-12",
+          "complete": true
+        },
+        {
+          "ticker": "PENG",
+          "profit": -165.80409818,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-10-13",
+          "complete": true
+        },
+        {
+          "ticker": "SLS",
+          "profit": -78.6436557,
+          "growth": 0.98956523,
+          "benchmark_growth": 0.89862317,
+          "entry_session": "2026-10-15",
+          "complete": true
+        },
+        {
+          "ticker": "MPC",
+          "profit": -67.60777207,
+          "growth": 0.69970775,
+          "benchmark_growth": 0.89049974,
+          "entry_session": "2026-10-16",
+          "complete": true
+        },
+        {
+          "ticker": "CAKE",
+          "profit": -14.70258471,
+          "growth": 0.79339233,
+          "benchmark_growth": 0.89049974,
+          "entry_session": "2026-10-16",
+          "complete": true
+        },
+        {
+          "ticker": "FRO",
+          "profit": -8.98658651,
+          "growth": 0.80887647,
+          "benchmark_growth": 0.89049974,
+          "entry_session": "2026-10-16",
+          "complete": true
+        },
+        {
+          "ticker": "MTRN",
+          "profit": -0.14797882,
+          "growth": 0.79444364,
+          "benchmark_growth": 0.89049974,
+          "entry_session": "2026-10-16",
+          "complete": true
+        },
+        {
+          "ticker": "AMN",
+          "profit": -113.79602898,
+          "growth": 0.73992134,
+          "benchmark_growth": 0.89747537,
+          "entry_session": "2026-10-19",
+          "complete": true
+        },
+        {
+          "ticker": "OKTA",
+          "profit": -108.18267184,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-10-23",
+          "complete": true
+        },
+        {
+          "ticker": "HNGE",
+          "profit": -88.3641136,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-10-26",
+          "complete": true
+        },
+        {
+          "ticker": "CDNA",
+          "profit": -85.27655502,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-10-30",
+          "complete": true
+        },
+        {
+          "ticker": "CBRL",
+          "profit": 76.63134404,
+          "growth": 0.89376708,
+          "benchmark_growth": 0.91476363,
+          "entry_session": "2026-11-03",
+          "complete": true
+        },
+        {
+          "ticker": "TBBB",
+          "profit": 16.63765525,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-11-04",
+          "complete": true
+        },
+        {
+          "ticker": "SEZL",
+          "profit": -55.05735274,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-11-05",
+          "complete": true
+        },
+        {
+          "ticker": "HAE",
+          "profit": -18.21148558,
+          "growth": 1.05331792,
+          "benchmark_growth": 0.92805445,
+          "entry_session": "2026-11-09",
+          "complete": true
+        },
+        {
+          "ticker": "ANF",
+          "profit": -1.14494586,
+          "growth": 1.15836598,
+          "benchmark_growth": 0.92805445,
+          "entry_session": "2026-11-09",
+          "complete": true
+        },
+        {
+          "ticker": "STGW",
+          "profit": -15.76171316,
+          "growth": 0.89343563,
+          "benchmark_growth": 0.92805445,
+          "entry_session": "2026-11-09",
+          "complete": true
+        },
+        {
+          "ticker": "CRL",
+          "profit": -11.41824915,
+          "growth": 0.93530165,
+          "benchmark_growth": 0.92805445,
+          "entry_session": "2026-11-09",
+          "complete": true
+        },
+        {
+          "ticker": "OSPN",
+          "profit": 15.16708053,
+          "growth": 1.12546891,
+          "benchmark_growth": 0.92805445,
+          "entry_session": "2026-11-09",
+          "complete": true
+        },
+        {
+          "ticker": "VLO",
+          "profit": 1.6280364,
+          "growth": 0.95329278,
+          "benchmark_growth": 0.92805445,
+          "entry_session": "2026-11-09",
+          "complete": true
+        },
+        {
+          "ticker": "QMCO",
+          "profit": 118.86623045,
+          "growth": 1.03097643,
+          "benchmark_growth": 0.92805445,
+          "entry_session": "2026-11-09",
+          "complete": true
+        },
+        {
+          "ticker": "RVTY",
+          "profit": 14.98415644,
+          "growth": 0.93330793,
+          "benchmark_growth": 0.92805445,
+          "entry_session": "2026-11-09",
+          "complete": true
+        },
+        {
+          "ticker": "PEB",
+          "profit": -7.6426029,
+          "growth": 0.94914477,
+          "benchmark_growth": 0.92805445,
+          "entry_session": "2026-11-09",
+          "complete": true
+        },
+        {
+          "ticker": "VAC",
+          "profit": 6.0631303,
+          "growth": 1.05358389,
+          "benchmark_growth": 0.92062198,
+          "entry_session": "2026-11-10",
+          "complete": true
+        },
+        {
+          "ticker": "ORKA",
+          "profit": -42.43504735,
+          "growth": 0.93774494,
+          "benchmark_growth": 0.9098441,
+          "entry_session": "2026-11-11",
+          "complete": true
+        },
+        {
+          "ticker": "CXW",
+          "profit": 9.61775846,
+          "growth": 0.95103574,
+          "benchmark_growth": 0.9098441,
+          "entry_session": "2026-11-11",
+          "complete": true
+        },
+        {
+          "ticker": "SN",
+          "profit": -8.58693425,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-11-16",
+          "complete": true
+        },
+        {
+          "ticker": "RNG",
+          "profit": -5.95446983,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-11-17",
+          "complete": true
+        },
+        {
+          "ticker": "CHYM",
+          "profit": -49.33984395,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-11-17",
+          "complete": true
+        },
+        {
+          "ticker": "PRCH",
+          "profit": -46.30881155,
+          "growth": null,
+          "benchmark_growth": null,
+          "entry_session": "2026-11-18",
+          "complete": true
+        },
+        {
+          "ticker": "KOD",
+          "profit": -15.02097054,
+          "growth": 1.030473,
+          "benchmark_growth": 0.93308489,
+          "entry_session": "2026-12-02",
+          "complete": true
+        },
+        {
+          "ticker": "AMPL",
+          "profit": 5.01261574,
+          "growth": 0.97917753,
+          "benchmark_growth": 0.93308489,
+          "entry_session": "2026-12-02",
+          "complete": true
+        },
+        {
+          "ticker": "NTSK",
+          "profit": -2.03408987,
+          "growth": 0.94216934,
+          "benchmark_growth": 0.93796573,
+          "entry_session": "2026-12-04",
+          "complete": true
+        }
+      ],
+      "executed_signal": false,
+      "warnings": []
     }
   ],
   "signal_log": [
@@ -26664,6 +27128,13 @@
       "execute_on": "2026-12-16",
       "market_active": false,
       "selected": []
+    },
+    {
+      "signal_session": "2026-12-15",
+      "generated_at": "2026-12-16T00:31:28.121387+00:00",
+      "execute_on": "2026-12-16",
+      "market_active": false,
+      "selected": []
     }
   ],
   "stock_ledger": {
@@ -26673,11 +27144,11 @@
       "dividends": 0.0,
       "fees": 8.989783817515857,
       "complete": true,
-      "reference_price": 227.1750030517578,
-      "growth": 1.3482196026810553,
+      "reference_price": 218.6300048828125,
+      "growth": 1.2975074473757418,
       "entry_session": "2026-09-22",
-      "benchmark_growth": 0.901037383923364,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.8895908185238137,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "DELL": {
@@ -26686,11 +27157,11 @@
       "dividends": 0.9870483613709683,
       "fees": 6.971328646365453,
       "complete": true,
-      "reference_price": 298.6099853515625,
-      "growth": 0.524776369549169,
+      "reference_price": 298.29998779296875,
+      "growth": 0.5242315806896256,
       "entry_session": "2026-09-22",
-      "benchmark_growth": 0.901037383923364,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.8895908185238137,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "TXG": {
@@ -26699,11 +27170,11 @@
       "dividends": 0.0,
       "fees": 6.898113271506154,
       "complete": true,
-      "reference_price": 60.349998474121094,
-      "growth": 0.7993377281340545,
+      "reference_price": 61.0099983215332,
+      "growth": 0.8080794479673274,
       "entry_session": "2026-09-24",
-      "benchmark_growth": 0.9127828418735973,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.9011870649596594,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "MXL": {
@@ -26712,11 +27183,11 @@
       "dividends": 0.0,
       "fees": 2.4612217413002604,
       "complete": true,
-      "reference_price": 42.599998474121094,
-      "growth": 0.5186267201201089,
+      "reference_price": 43.06999969482422,
+      "growth": 0.5243486731782477,
       "entry_session": "2026-09-24",
-      "benchmark_growth": 0.9127828418735973,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9011870649596594,
+      "benchmark_price": 688.5700073242188
     },
     "TWST": {
       "purchases": 1975.3164994997196,
@@ -26724,11 +27195,11 @@
       "dividends": 0.0,
       "fees": 4.119687841537576,
       "complete": true,
-      "reference_price": 98.33999633789062,
-      "growth": 0.6235099897081537,
+      "reference_price": 101.33999633789062,
+      "growth": 0.6425310395228947,
       "entry_session": "2026-09-24",
-      "benchmark_growth": 0.9127828418735973,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.9011870649596594,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "XHLD": {
@@ -26737,11 +27208,11 @@
       "dividends": 0.0,
       "fees": 1.0685038735433883,
       "complete": true,
-      "reference_price": 1.059999942779541,
-      "growth": 0.08731465509081,
+      "reference_price": 1.1799999475479126,
+      "growth": 0.09719933395199093,
       "entry_session": "2026-09-24",
-      "benchmark_growth": 0.9127828418735973,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.9011870649596594,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "AEHR": {
@@ -26750,11 +27221,11 @@
       "dividends": 0.0,
       "fees": 2.1980552429198377,
       "complete": true,
-      "reference_price": 43.27000045776367,
-      "growth": 0.45643458929151726,
+      "reference_price": 43.36000061035156,
+      "growth": 0.4573839579591401,
       "entry_session": "2026-09-24",
-      "benchmark_growth": 0.9127828418735973,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9011870649596594,
+      "benchmark_price": 688.5700073242188
     },
     "ATEX": {
       "purchases": 2579.3230376207753,
@@ -26762,11 +27233,11 @@
       "dividends": 0.0,
       "fees": 5.198633094955327,
       "complete": true,
-      "reference_price": 98.57499694824219,
-      "growth": 1.1880799746649306,
+      "reference_price": 103.37999725341797,
+      "growth": 1.2459924759844656,
       "entry_session": "2026-09-24",
-      "benchmark_growth": 0.9127828418735973,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.9011870649596594,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "TH": {
@@ -26775,11 +27246,11 @@
       "dividends": 0.0,
       "fees": 2.019411228667059,
       "complete": true,
-      "reference_price": 11.5600004196167,
-      "growth": 0.5536398890924225,
+      "reference_price": 11.399999618530273,
+      "growth": 0.545977015169177,
       "entry_session": "2026-09-24",
-      "benchmark_growth": 0.9127828418735973,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.9011870649596594,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "APPS": {
@@ -26788,11 +27259,11 @@
       "dividends": 0.0,
       "fees": 4.890409425607956,
       "complete": true,
-      "reference_price": 7.289999961853027,
-      "growth": 0.6434245375942121,
+      "reference_price": 7.550000190734863,
+      "growth": 0.6663724838106839,
       "entry_session": "2026-09-24",
-      "benchmark_growth": 0.9127828418735973,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9011870649596594,
+      "benchmark_price": 688.5700073242188
     },
     "MU": {
       "purchases": 1846.617240201357,
@@ -26800,11 +27271,11 @@
       "dividends": 0.0,
       "fees": 3.676285230900182,
       "complete": true,
-      "reference_price": 739.6500244140625,
-      "growth": 0.675078637729237,
+      "reference_price": 743.260009765625,
+      "growth": 0.6783734716546275,
       "entry_session": "2026-09-25",
-      "benchmark_growth": 0.9071905696010981,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.895665835588866,
+      "benchmark_price": 688.5700073242188
     },
     "BE": {
       "purchases": 1100.6590833582252,
@@ -26812,11 +27283,11 @@
       "dividends": 0.0,
       "fees": 2.1838818238211957,
       "complete": true,
-      "reference_price": 176.64999389648438,
-      "growth": 0.6252875572197816,
+      "reference_price": 178.16000366210938,
+      "growth": 0.6306325351442018,
       "entry_session": "2026-09-28",
-      "benchmark_growth": 0.9076983338795925,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.8961671493502953,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "VSXY": {
@@ -26825,11 +27296,11 @@
       "dividends": 0.0,
       "fees": 4.628856635100749,
       "complete": true,
-      "reference_price": 80.29000091552734,
-      "growth": 0.894297193218965,
+      "reference_price": 78.62000274658203,
+      "growth": 0.87569618863385,
       "entry_session": "2026-09-29",
-      "benchmark_growth": 0.9094975120073685,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.8979434711455011,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "IOVA": {
@@ -26838,11 +27309,11 @@
       "dividends": 0.0,
       "fees": 2.4079580450093707,
       "complete": true,
-      "reference_price": 6.300000190734863,
-      "growth": 0.43003415390988897,
+      "reference_price": 6.059999942779541,
+      "growth": 0.41365188399830793,
       "entry_session": "2026-09-30",
-      "benchmark_growth": 0.9099484396477424,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.8983886703079915,
+      "benchmark_price": 688.5700073242188
     },
     "FCEL": {
       "purchases": 1848.6112726973188,
@@ -26850,11 +27321,11 @@
       "dividends": 0.0,
       "fees": 3.7610305705510827,
       "complete": true,
-      "reference_price": 7.46999979019165,
-      "growth": 0.4532766988886685,
+      "reference_price": 7.53000020980835,
+      "growth": 0.45691750115100627,
       "entry_session": "2026-10-01",
-      "benchmark_growth": 0.9124365561274149,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9008451783455346,
+      "benchmark_price": 688.5700073242188
     },
     "ECO": {
       "purchases": 3304.293437377218,
@@ -26862,11 +27333,11 @@
       "dividends": 0.0,
       "fees": 6.677365929646088,
       "complete": true,
-      "reference_price": 73.43000030517578,
-      "growth": 0.9379267877318948,
+      "reference_price": 72.87000274658203,
+      "growth": 0.9307738977811029,
       "entry_session": "2026-10-02",
-      "benchmark_growth": 0.9050714750035697,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.8935736614669263,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "BAND": {
@@ -26875,11 +27346,11 @@
       "dividends": 0.0,
       "fees": 1.9159955048116002,
       "complete": true,
-      "reference_price": 36.130001068115234,
-      "growth": 0.5755017803541267,
+      "reference_price": 36.90999984741211,
+      "growth": 0.5879261001130193,
       "entry_session": "2026-10-05",
-      "benchmark_growth": 0.906118035135676,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.8946069263471258,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "XRPN": {
@@ -26888,11 +27359,11 @@
       "dividends": 0.0,
       "fees": 3.9996663700711643,
       "complete": true,
-      "reference_price": 7.050000190734863,
-      "growth": 0.16022727706215606,
+      "reference_price": 7.369999885559082,
+      "growth": 0.16749999739907015,
       "entry_session": "2026-10-05",
-      "benchmark_growth": 0.906118035135676,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.8946069263471258,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "COHU": {
@@ -26901,11 +27372,11 @@
       "dividends": 0.0,
       "fees": 1.8601461474443357,
       "complete": true,
-      "reference_price": 38.4900016784668,
-      "growth": 0.5142972148834772,
+      "reference_price": 38.2400016784668,
+      "growth": 0.5109567550727727,
       "entry_session": "2026-10-06",
-      "benchmark_growth": 0.8962667490770011,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.8848807886920047,
+      "benchmark_price": 688.5700073242188
     },
     "XMTR": {
       "purchases": 974.6080863853766,
@@ -26913,11 +27384,11 @@
       "dividends": 0.0,
       "fees": 1.92942759708014,
       "complete": true,
-      "reference_price": 104.11000061035156,
-      "growth": 0.9479195017268429,
+      "reference_price": 101.7300033569336,
+      "growth": 0.9262496736858766,
       "entry_session": "2026-10-06",
-      "benchmark_growth": 0.8962667490770011,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.8848807886920047,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "LIND": {
@@ -26926,11 +27397,11 @@
       "dividends": 0.0,
       "fees": 4.654459513372615,
       "complete": true,
-      "reference_price": 40.349998474121094,
-      "growth": 1.1450055775331232,
+      "reference_price": 40.33000183105469,
+      "growth": 1.1444381359294349,
       "entry_session": "2026-10-07",
-      "benchmark_growth": 0.89901642898909,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.8875955373221034,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "PBF": {
@@ -26939,11 +27410,11 @@
       "dividends": 0.0,
       "fees": 6.119118487424275,
       "complete": true,
-      "reference_price": 55.150001525878906,
-      "growth": 0.6275069707629582,
+      "reference_price": 53.650001525878906,
+      "growth": 0.6104396918853184,
       "entry_session": "2026-10-09",
-      "benchmark_growth": 0.8984721238919958,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.8870581469479745,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "WFF": {
@@ -26952,11 +27423,11 @@
       "dividends": 0.0,
       "fees": 0.9249783232171478,
       "complete": true,
-      "reference_price": 0.06300000101327896,
-      "growth": 0.004271186509374843,
+      "reference_price": 0.053300000727176666,
+      "growth": 0.00361355937133401,
       "entry_session": "2026-10-12",
-      "benchmark_growth": 0.8955417016862369,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.8841649521314727,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "DINO": {
@@ -26965,11 +27436,11 @@
       "dividends": 0.0,
       "fees": 4.716964915559688,
       "complete": true,
-      "reference_price": 81.6500015258789,
-      "growth": 0.6660415594007656,
+      "reference_price": 80.13999938964844,
+      "growth": 0.6537240559259535,
       "entry_session": "2026-10-12",
-      "benchmark_growth": 0.8955417016862369,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.8841649521314727,
+      "benchmark_price": 688.5700073242188
     },
     "PENG": {
       "purchases": 856.3951309409014,
@@ -26977,11 +27448,11 @@
       "dividends": 0.0,
       "fees": 1.5485346984021757,
       "complete": true,
-      "reference_price": 35.47999954223633,
-      "growth": 0.4648237742842733,
+      "reference_price": 35.31999969482422,
+      "growth": 0.4627276149291845,
       "entry_session": "2026-10-13",
-      "benchmark_growth": 0.8972006696954181,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.8858028450042038,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "SLS": {
@@ -26990,11 +27461,11 @@
       "dividends": 0.0,
       "fees": 1.4423465342363688,
       "complete": true,
-      "reference_price": 14.15999984741211,
-      "growth": 1.2313043345575743,
+      "reference_price": 11.380000114440918,
+      "growth": 0.9895652273426881,
       "entry_session": "2026-10-15",
-      "benchmark_growth": 0.9101859610776913,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.8986231743219817,
+      "benchmark_price": 688.5700073242188
     },
     "MPC": {
       "purchases": 2134.8722115632872,
@@ -27002,11 +27473,11 @@
       "dividends": 0.0,
       "fees": 4.206342994046915,
       "complete": true,
-      "reference_price": 344.20001220703125,
-      "growth": 0.718280424550145,
+      "reference_price": 335.29998779296875,
+      "growth": 0.6997077543353794,
       "entry_session": "2026-10-16",
-      "benchmark_growth": 0.9019579968495737,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.8904997362015736,
+      "benchmark_price": 688.5700073242188
     },
     "CAKE": {
       "purchases": 756.9121625241075,
@@ -27014,11 +27485,11 @@
       "dividends": 0.0,
       "fees": 1.5006223626969009,
       "complete": true,
-      "reference_price": 96.6500015258789,
-      "growth": 0.8286294497521277,
+      "reference_price": 92.54000091552734,
+      "growth": 0.7933923313820402,
       "entry_session": "2026-10-16",
-      "benchmark_growth": 0.9019579968495737,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.8904997362015736,
+      "benchmark_price": 688.5700073242188
     },
     "FRO": {
       "purchases": 756.9121625241075,
@@ -27026,11 +27497,11 @@
       "dividends": 0.0,
       "fees": 1.50634408261723,
       "complete": true,
-      "reference_price": 41.560001373291016,
-      "growth": 0.8127878770837351,
+      "reference_price": 41.36000061035156,
+      "growth": 0.8088764673110407,
       "entry_session": "2026-10-16",
-      "benchmark_growth": 0.9019579968495737,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.8904997362015736,
+      "benchmark_price": 688.5700073242188
     },
     "MTRN": {
       "purchases": 746.539442847319,
@@ -27038,11 +27509,11 @@
       "dividends": 0.0,
       "fees": 1.494425332208637,
       "complete": true,
-      "reference_price": 200.61000061035156,
-      "growth": 0.8045907546790763,
+      "reference_price": 198.0800018310547,
+      "growth": 0.7944436352883265,
       "entry_session": "2026-10-16",
-      "benchmark_growth": 0.9019579968495737,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.8904997362015736,
+      "benchmark_price": 688.5700073242188
     },
     "AMN": {
       "purchases": 2152.5412891651213,
@@ -27050,11 +27521,11 @@
       "dividends": 0.0,
       "fees": 4.195482031384974,
       "complete": true,
-      "reference_price": 31.06999969482422,
-      "growth": 0.7637659651362179,
+      "reference_price": 30.100000381469727,
+      "growth": 0.7399213410930101,
       "entry_session": "2026-10-19",
-      "benchmark_growth": 0.9090233833793572,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.8974753657352221,
+      "benchmark_price": 688.5700073242188
     },
     "OKTA": {
       "purchases": 1487.8466731365784,
@@ -27062,11 +27533,11 @@
       "dividends": 0.0,
       "fees": 2.870381055491642,
       "complete": true,
-      "reference_price": 196.3300018310547,
-      "growth": 0.9744391800392492,
+      "reference_price": 206.5399932861328,
+      "growth": 1.0251141436663334,
       "entry_session": "2026-10-23",
-      "benchmark_growth": 0.9177917755872554,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.9061323663664251,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "HNGE": {
@@ -27075,11 +27546,11 @@
       "dividends": 0.0,
       "fees": 5.295622096846266,
       "complete": true,
-      "reference_price": 117.55999755859375,
-      "growth": 1.052556137423911,
+      "reference_price": 119.69000244140625,
+      "growth": 1.0716268226800054,
       "entry_session": "2026-10-26",
-      "benchmark_growth": 0.9149622731069611,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.9033388092151113,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "CDNA": {
@@ -27088,11 +27559,11 @@
       "dividends": 0.0,
       "fees": 3.9311991613675654,
       "complete": true,
-      "reference_price": 82.8499984741211,
-      "growth": 1.0277243772198383,
+      "reference_price": 81.69999694824219,
+      "growth": 1.0134590226784628,
       "entry_session": "2026-10-30",
-      "benchmark_growth": 0.9160077598611561,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.9043710143533381,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "CBRL": {
@@ -27101,11 +27572,11 @@
       "dividends": 0.0,
       "fees": 5.190392330200812,
       "complete": true,
-      "reference_price": 66.51000213623047,
-      "growth": 0.9573916937892538,
+      "reference_price": 62.09000015258789,
+      "growth": 0.8937670802010026,
       "entry_session": "2026-11-03",
-      "benchmark_growth": 0.9265340969167569,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9147636273174923,
+      "benchmark_price": 688.5700073242188
     },
     "TBBB": {
       "purchases": 1911.4118519388135,
@@ -27113,11 +27584,11 @@
       "dividends": 0.0,
       "fees": 3.8433046637890653,
       "complete": true,
-      "reference_price": 65.08000183105469,
-      "growth": 1.021022907394126,
+      "reference_price": 65.01000213623047,
+      "growth": 1.0199247007267127,
       "entry_session": "2026-11-04",
-      "benchmark_growth": 0.9140748916791748,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.9024627008706939,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "SEZL": {
@@ -27126,11 +27597,11 @@
       "dividends": 0.0,
       "fees": 2.5253924046063134,
       "complete": true,
-      "reference_price": 150.38999938964844,
-      "growth": 0.8705140320185512,
+      "reference_price": 141.85000610351562,
+      "growth": 0.8210813302491905,
       "entry_session": "2026-11-05",
-      "benchmark_growth": 0.9111134588795877,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.8995388894115992,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "HAE": {
@@ -27139,11 +27610,11 @@
       "dividends": 0.0,
       "fees": 1.2442299280648308,
       "complete": true,
-      "reference_price": 127.0,
-      "growth": 1.04820069463003,
+      "reference_price": 127.62000274658203,
+      "growth": 1.0533179175405798,
       "entry_session": "2026-11-09",
-      "benchmark_growth": 0.9399959312638607,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9280544457112057,
+      "benchmark_price": 688.5700073242188
     },
     "ANF": {
       "purchases": 1274.6924291417997,
@@ -27151,11 +27622,11 @@
       "dividends": 0.0,
       "fees": 2.5507907031298265,
       "complete": true,
-      "reference_price": 182.39999389648438,
-      "growth": 1.2096292991430133,
+      "reference_price": 174.6699981689453,
+      "growth": 1.1583659788186271,
       "entry_session": "2026-11-09",
-      "benchmark_growth": 0.9399959312638607,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9280544457112057,
+      "benchmark_price": 688.5700073242188
     },
     "STGW": {
       "purchases": 630.5985918568681,
@@ -27163,11 +27634,11 @@
       "dividends": 0.0,
       "fees": 1.2466821527056156,
       "complete": true,
-      "reference_price": 10.739999771118164,
-      "growth": 0.9156010392367483,
+      "reference_price": 10.479999542236328,
+      "growth": 0.8934356309649363,
       "entry_session": "2026-11-09",
-      "benchmark_growth": 0.9399959312638607,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9280544457112057,
+      "benchmark_price": 688.5700073242188
     },
     "CRL": {
       "purchases": 1274.6924291417997,
@@ -27175,11 +27646,11 @@
       "dividends": 0.0,
       "fees": 2.54050711624702,
       "complete": true,
-      "reference_price": 321.4599914550781,
-      "growth": 0.9360004343405567,
+      "reference_price": 321.2200012207031,
+      "growth": 0.9353016507606913,
       "entry_session": "2026-11-09",
-      "benchmark_growth": 0.9399959312638607,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9280544457112057,
+      "benchmark_price": 688.5700073242188
     },
     "OSPN": {
       "purchases": 1274.6924291417997,
@@ -27187,11 +27658,11 @@
       "dividends": 0.0,
       "fees": 2.567119057875625,
       "complete": true,
-      "reference_price": 24.170000076293945,
-      "growth": 1.1208316122947943,
+      "reference_price": 24.270000457763672,
+      "growth": 1.125468914257517,
       "entry_session": "2026-11-09",
-      "benchmark_growth": 0.9399959312638607,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9280544457112057,
+      "benchmark_price": 688.5700073242188
     },
     "VLO": {
       "purchases": 630.5985918568681,
@@ -27199,11 +27670,11 @@
       "dividends": 0.0,
       "fees": 1.26408930942527,
       "complete": true,
-      "reference_price": 331.0899963378906,
-      "growth": 0.9646261973378657,
+      "reference_price": 327.20001220703125,
+      "growth": 0.9532927815253683,
       "entry_session": "2026-11-09",
-      "benchmark_growth": 0.9399959312638607,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9280544457112057,
+      "benchmark_price": 688.5700073242188
     },
     "QMCO": {
       "purchases": 1274.6924291417997,
@@ -27211,11 +27682,11 @@
       "dividends": 0.0,
       "fees": 2.670922010748339,
       "complete": true,
-      "reference_price": 15.279999732971191,
-      "growth": 1.0289561845424615,
+      "reference_price": 15.3100004196167,
+      "growth": 1.0309764327495217,
       "entry_session": "2026-11-09",
-      "benchmark_growth": 0.9399959312638607,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9280544457112057,
+      "benchmark_price": 688.5700073242188
     },
     "RVTY": {
       "purchases": 630.5985918568681,
@@ -27223,11 +27694,11 @@
       "dividends": 0.0,
       "fees": 1.2774587989556716,
       "complete": true,
-      "reference_price": 146.60000610351562,
-      "growth": 0.9311483983117643,
+      "reference_price": 146.94000244140625,
+      "growth": 0.9333079278634561,
       "entry_session": "2026-11-09",
-      "benchmark_growth": 0.9399959312638607,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9280544457112057,
+      "benchmark_price": 688.5700073242188
     },
     "PEB": {
       "purchases": 1255.705403057894,
@@ -27235,11 +27706,11 @@
       "dividends": 0.0,
       "fees": 2.506274477696481,
       "complete": true,
-      "reference_price": 20.75,
-      "growth": 0.9593158023619908,
+      "reference_price": 20.530000686645508,
+      "growth": 0.9491447749976654,
       "entry_session": "2026-11-09",
-      "benchmark_growth": 0.9399959312638607,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9280544457112057,
+      "benchmark_price": 688.5700073242188
     },
     "VAC": {
       "purchases": 666.4066850655217,
@@ -27247,11 +27718,11 @@
       "dividends": 0.0,
       "fees": 1.3402167171518489,
       "complete": true,
-      "reference_price": 125.79000091552734,
-      "growth": 1.0995629303997154,
+      "reference_price": 120.52999877929688,
+      "growth": 1.0535838913606244,
       "entry_session": "2026-11-10",
-      "benchmark_growth": 0.9324678321780471,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9206219818121862,
+      "benchmark_price": 688.5700073242188
     },
     "ORKA": {
       "purchases": 644.0938372849316,
@@ -27259,11 +27730,11 @@
       "dividends": 0.0,
       "fees": 1.2469996268450143,
       "complete": true,
-      "reference_price": 109.37000274658203,
-      "growth": 0.974082685568648,
+      "reference_price": 105.29000091552734,
+      "growth": 0.9377449417548585,
       "entry_session": "2026-11-11",
-      "benchmark_growth": 0.9215512736854996,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9098441046917466,
+      "benchmark_price": 688.5700073242188
     },
     "CXW": {
       "purchases": 644.0938372849316,
@@ -27271,11 +27742,11 @@
       "dividends": 0.0,
       "fees": 1.2991045375691181,
       "complete": true,
-      "reference_price": 31.3799991607666,
-      "growth": 0.9849340414190385,
+      "reference_price": 30.299999237060547,
+      "growth": 0.9510357393783552,
       "entry_session": "2026-11-11",
-      "benchmark_growth": 0.9215512736854996,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9098441046917466,
+      "benchmark_price": 688.5700073242188
     },
     "SN": {
       "purchases": 624.4886686903889,
@@ -27283,11 +27754,11 @@
       "dividends": 0.0,
       "fees": 1.2416320351696304,
       "complete": true,
-      "reference_price": 239.25999450683594,
-      "growth": 1.0540087863737266,
+      "reference_price": 243.3300018310547,
+      "growth": 1.0719383340575097,
       "entry_session": "2026-11-16",
-      "benchmark_growth": 0.9303284391059781,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.9185097670827163,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "RNG": {
@@ -27296,11 +27767,11 @@
       "dividends": 0.0,
       "fees": 1.247914771127737,
       "complete": true,
-      "reference_price": 67.80000305175781,
-      "growth": 0.926356070366803,
+      "reference_price": 67.5999984741211,
+      "growth": 0.9236233941683449,
       "entry_session": "2026-11-17",
-      "benchmark_growth": 0.9445279308223603,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.9325288718212972,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "CHYM": {
@@ -27309,11 +27780,11 @@
       "dividends": 0.0,
       "fees": 2.4186719911917662,
       "complete": true,
-      "reference_price": 33.63999938964844,
-      "growth": 0.9979234738438052,
+      "reference_price": 33.34000015258789,
+      "growth": 0.9890240598655138,
       "entry_session": "2026-11-17",
-      "benchmark_growth": 0.9445279308223603,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.9325288718212972,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "PRCH": {
@@ -27322,11 +27793,11 @@
       "dividends": 0.0,
       "fees": 2.3961974360438165,
       "complete": true,
-      "reference_price": 23.149999618530273,
-      "growth": 1.1237863684388245,
+      "reference_price": 22.809999465942383,
+      "growth": 1.1072815069683495,
       "entry_session": "2026-11-18",
-      "benchmark_growth": 0.9509933557676256,
-      "benchmark_price": 697.4299926757812,
+      "benchmark_growth": 0.9389121615402196,
+      "benchmark_price": 688.5700073242188,
       "reference_incomplete": true
     },
     "KOD": {
@@ -27335,11 +27806,11 @@
       "dividends": 0.0,
       "fees": 2.3835732215083003,
       "complete": true,
-      "reference_price": 119.04000091552734,
-      "growth": 0.9965676346321505,
+      "reference_price": 123.08999633789062,
+      "growth": 1.0304729969246096,
       "entry_session": "2026-12-02",
-      "benchmark_growth": 0.9450911052768135,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9330848918409408,
+      "benchmark_price": 688.5700073242188
     },
     "AMPL": {
       "purchases": 596.6779519638607,
@@ -27347,11 +27818,11 @@
       "dividends": 0.0,
       "fees": 1.19956808775434,
       "complete": true,
-      "reference_price": 18.459999084472656,
-      "growth": 0.9609578326005115,
+      "reference_price": 18.809999465942383,
+      "growth": 0.9791775305781459,
       "entry_session": "2026-12-02",
-      "benchmark_growth": 0.9450911052768135,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9330848918409408,
+      "benchmark_price": 688.5700073242188
     },
     "NTSK": {
       "purchases": 601.4273574490812,
@@ -27359,11 +27830,11 @@
       "dividends": 0.0,
       "fees": 1.2020226476727156,
       "complete": true,
-      "reference_price": 32.810001373291016,
-      "growth": 0.9078583820532315,
+      "reference_price": 34.04999923706055,
+      "growth": 0.9421693362511087,
       "entry_session": "2026-12-04",
-      "benchmark_growth": 0.9500347449187531,
-      "benchmark_price": 697.4299926757812
+      "benchmark_growth": 0.9379657286564017,
+      "benchmark_price": 688.5700073242188
     }
   }
 }
