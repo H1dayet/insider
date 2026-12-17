@@ -1,13 +1,13 @@
 {
   "meta": {
     "source": "Nasdaq Trader Symbol Directory",
-    "nasdaq_file_timestamp": "File Creation Time: 1216202610:01",
-    "other_listed_file_timestamp": "File Creation Time: 1216202610:01",
-    "retrieved_at": "2026-12-16T15:25:51.144482+00:00",
+    "nasdaq_file_timestamp": "File Creation Time: 1216202621:31",
+    "other_listed_file_timestamp": "File Creation Time: 1216202621:31",
+    "retrieved_at": "2026-12-17T02:40:22.670838+00:00",
     "directory_rows": 6668,
-    "eligible_common_shares": 4696,
-    "unclassified_sectors": 169,
-    "unresolved_issuer_ids": 4696
+    "eligible_common_shares": 4695,
+    "unclassified_sectors": 170,
+    "unresolved_issuer_ids": 4695
   },
   "securities": [
     {
@@ -5443,6 +5443,13 @@
       "exchange": "NYSE"
     },
     {
+      "ticker": "CAPN",
+      "name": "Cayson Acquisition Corp - Ordinary Shares",
+      "sector": "Unclassified",
+      "permanent_id": "issuer-unresolved:CAPN",
+      "exchange": "Nasdaq"
+    },
+    {
       "ticker": "CAPR",
       "name": "Capricor Therapeutics, Inc. - Common Stock",
       "sector": "Health Care",
@@ -6966,13 +6973,6 @@
       "name": "CNS Pharmaceuticals, Inc. - Common Stock",
       "sector": "Health Care",
       "permanent_id": "issuer-unresolved:CNSP",
-      "exchange": "Nasdaq"
-    },
-    {
-      "ticker": "CNSY",
-      "name": "Cerenome, Inc. - Common Stock",
-      "sector": "Health Care",
-      "permanent_id": "issuer-unresolved:CNSY",
       "exchange": "Nasdaq"
     },
     {
@@ -15009,13 +15009,6 @@
       "name": "Immunome, Inc. - Common Stock",
       "sector": "Health Care",
       "permanent_id": "issuer-unresolved:IMNM",
-      "exchange": "Nasdaq"
-    },
-    {
-      "ticker": "IMNN",
-      "name": "Imunon, Inc. - Common Stock",
-      "sector": "Health Care",
-      "permanent_id": "issuer-unresolved:IMNN",
       "exchange": "Nasdaq"
     },
     {
@@ -28229,7 +28222,7 @@
     },
     {
       "ticker": "SYY",
-      "name": "Sysco Corporation Common Stock",
+      "name": "Sysco Holdings Corporation Common Stock",
       "sector": "Consumer Discretionary",
       "permanent_id": "issuer-unresolved:SYY",
       "exchange": "NYSE"
