@@ -4,12 +4,12 @@
     "generated_at": "2026-12-18T10:42:29.909996+00:00",
     "latest_completed_session": "2026-12-17",
     "provider": "Nasdaq Trader listing directories; Yahoo Finance via yfinance; SEC company_tickers for issuer IDs",
-    "data_status": "complete provider bars",
+    "data_status": "provider data delayed",
     "freshness": {
-      "expected_session": "2026-12-17",
-      "delayed": false,
-      "last_attempt_at": "2026-12-18T10:35:48.567602+00:00",
-      "message": ""
+      "expected_session": "2026-12-18",
+      "delayed": true,
+      "last_attempt_at": "2026-12-19T01:29:38.798737+00:00",
+      "message": "Price data delayed: waiting for complete SPY prices for 2026-12-18. Track record remains through 2026-12-17; profit has not been recalculated. Automatic retries will catch up using the saved recommendations when prices arrive."
     },
     "strategy_version": "3.0.0",
     "data_version": "nasdaq-directory-yahoo-v2",
